@@ -1,0 +1,24 @@
+@"
+# Java / IDE
+*.class
+out/
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Database and exports
+volunteers.db
+*.csv
+
+# Build artifacts and logs
+*.log
+
+# Dependency jars (we prefer instructions to download)
+lib/*.jar
+
+# Optional: sensitive config
+*.keystore
+"@ | Set-Content -Path .\.gitignore -Encoding UTF8

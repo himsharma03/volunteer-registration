@@ -1,0 +1,11 @@
+
+CREATE TABLE volunteers (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  email VARCHAR(255) NOT NULL,
+  phone VARCHAR(50),
+  role VARCHAR(100),
+  availability TEXT,
+  resume_path VARCHAR(1024),
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
